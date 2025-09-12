@@ -98,20 +98,20 @@ The confusion matrix analysis shows that all models struggled to categorise indi
 - Overall, while the other models struggled with the two categories, **logistic regression** handled it better, classifying 75 correctly and 9 incorrectly as shown below.
 
 
-  <figure>
+<figure>
     <img src="results\confusion_matrix_log_reg.png" width=400>
     <figcaption style="font-size: 16px;"><b> Figure 4. Confusion Matrix Logistic Regression</b></figcaption>
-  </figure>
+</figure>
 
-  <figure>
+<figure>
     <img src="results\confusion_matrix_dec_tree.png" width=400>
     <figcaption style="font-size: 16px;"><b> Figure 5. Confusion Matrix Decision Tree</b></figcaption>
-  </figure>
+</figure>
 
-    <figure>
-        <img src="results\confusion_matrix_random_forest.png" width=400>
-        <figcaption style="font-size: 16px;"><b> Figure 6. Confusion Matrix Random Forest</b></figcaption>
-    </figure>
+<figure>
+    <img src="results\confusion_matrix_random_forest.png" width=400>
+    <figcaption style="font-size: 16px;"><b> Figure 6. Confusion Matrix Random Forest</b></figcaption>
+</figure>
 
 ---
 
