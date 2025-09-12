@@ -108,10 +108,10 @@ The confusion matrix analysis shows that all models struggled to categorise indi
     <figcaption style="font-size: 16px;"><b> Figure 5. Confusion Matrix Decision Tree</b></figcaption>
   </figure>
 
-<figure>
-    <img src="results\confusion_matrix_random_forest.png" width=400>
-    <figcaption style="font-size: 16px;"><b> Figure 6. Confusion Matrix Random Forest</b></figcaption>
-  </figure>
+    <figure>
+        <img src="results\confusion_matrix_random_forest.png" width=400>
+        <figcaption style="font-size: 16px;"><b> Figure 6. Confusion Matrix Random Forest</b></figcaption>
+    </figure>
 
 ---
 
